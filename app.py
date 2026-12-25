@@ -2,7 +2,6 @@
 import gradio as gr
 from google import genai
 from google.genai import types
-from google.colab import userdata
 import os
 
 # 1. Initialize Gemini Client securely
