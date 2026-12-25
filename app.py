@@ -110,4 +110,4 @@ with gr.Blocks() as demo:
 
 # 5. Launch the app
 # In Colab/Notebooks, this will automatically generate a public shareable link
-demo.launch(theme=gr.themes.Soft(primary_hue="indigo", secondary_hue="slate") ,servername="0.0.0.0",server_port=int(os.environ.get("PORT",7860)))
+demo.launch(theme=gr.themes.Soft(primary_hue="indigo", secondary_hue="slate") ,server_name="0.0.0.0",server_port=int(os.environ.get("PORT",7860)))
